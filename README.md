@@ -10,6 +10,16 @@ The project was developed and experimented with using Jupyter Notebook.
 
 ---
 
+## Project Highlights
+- MFCC-based feature extraction for speech signals
+- 1D CNN model implemented using PyTorch
+- Clean training and evaluation pipeline
+- Confusion matrix–based evaluation
+- Support for file-based and live microphone inference
+- Dataset excluded intentionally for reproducibility and clean version control
+
+---
+
 ## Dataset
 The project is based on a speech commands dataset containing short audio
 recordings of spoken words.  
@@ -34,6 +44,13 @@ The dataset is organized into two classes:
 - ReLU activation and max pooling layers
 - Adaptive average pooling to avoid hard-coded feature dimensions
 - Fully connected layers for binary classification
+
+---
+
+## Design Choices
+
+MFCC features were chosen as they effectively capture the perceptual characteristics of speech while keeping the model lightweight.
+A 1D CNN was used instead of a 2D CNN to directly model temporal patterns in speech features with lower computational cost.
 
 ---
 
